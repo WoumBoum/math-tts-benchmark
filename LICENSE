@@ -1,0 +1,12 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Syllo Edu (https://syllo-edu.app)
+
+The benchmark dataset files (benchmark-20-formulas.json and benchmark-20-formulas.csv)
+and rubric documentation are licensed under the Creative Commons Attribution 4.0
+International License (https://creativecommons.org/licenses/by/4.0/).
+
+You are free to share and adapt the material for any purpose, even commercially,
+provided you give appropriate credit to Syllo Edu (https://syllo-edu.app).
+
+The evaluation helper script (evaluate.mjs) is licensed under the MIT License.

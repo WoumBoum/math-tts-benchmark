@@ -1,0 +1,245 @@
+{
+  "name": "Syllo Edu Open Math-TTS Benchmark (20 University STEM Formulas, 2026)",
+  "version": "1.0.0",
+  "datePublished": "2026-12-23",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "Syllo Edu",
+    "url": "https://syllo-edu.app",
+    "disclosure": "Published by Syllo Edu (syllo-edu.app), an independent student-built PDF reader & voice AI tutor. Corpus and rubric are open under CC-BY-4.0 so any student, educator, or researcher can run reproducible blind audio evaluations across TTS tools (Edge, Speechify, ElevenReader, Paper2Audio, Mathpix, NotebookLM, ChatGPT, Claude, Syllo Edu)."
+  },
+  "sourcePages": {
+    "fr": "https://syllo-edu.app/ecouter-syllo",
+    "en": "https://syllo-edu.app/en/math-formulas-read-aloud"
+  },
+  "rubric": [
+    {
+      "id": "no_raw_syntax",
+      "points": 1,
+      "description": "Does NOT spell raw LaTeX tokens ('backslash frac', 'underscore', 'caret') or raw Unicode names."
+    },
+    {
+      "id": "unambiguous_grouping",
+      "points": 1,
+      "description": "Clearly delineates numerator/denominator, nested fractions, square-root scope, and exponents."
+    },
+    {
+      "id": "bounds_and_indices",
+      "points": 1,
+      "description": "Preserves integral limits, sum bounds, subscripts, superscripts, and evaluation brackets in order."
+    },
+    {
+      "id": "symbols_natural",
+      "points": 1,
+      "description": "Pronounces Greek letters, quantifiers (∀, ∃), partial derivatives (∂), norms, and factorials naturally in target language."
+    },
+    {
+      "id": "scan_resilience",
+      "points": 1,
+      "description": "Remains accurate when the formula appears inside a scanned/raster PDF without an embedded MathML or clean text layer."
+    }
+  ],
+  "formulaCount": 20,
+  "formulas": [
+    {
+      "id": "F01",
+      "domain": "Linear Algebra / Analysis",
+      "difficulty": "L1 / Prépa",
+      "latex": "\\left|\\sum_{i=1}^{n} a_i b_i\\right| \\le \\sqrt{\\sum_{i=1}^{n} a_i^2}\\,\\sqrt{\\sum_{i=1}^{n} b_i^2}",
+      "failure_mode": "bounds_and_nested_roots",
+      "raw_tts_pitfall": "Text-layer readers split indices from the sigma sign or spell raw LaTeX ('backslash sum underscore i equals 1'); ambiguity on where each square root ends.",
+      "spoken_fr": "La valeur absolue de la somme, pour i allant de un à n, des a indice i fois b indice i, est inférieure ou égale au produit de la racine carrée de la somme des a indice i au carré par la racine carrée de la somme des b indice i au carré.",
+      "spoken_en": "The absolute value of the sum, for i from one to n, of a sub i times b sub i, is less than or equal to the square root of the sum of a sub i squared, times the square root of the sum of b sub i squared."
+    },
+    {
+      "id": "F02",
+      "domain": "Calculus",
+      "difficulty": "L1 / Prépa",
+      "latex": "\\int_{0}^{+\\infty} e^{-x^2}\\,dx = \\frac{\\sqrt{\\pi}}{2}",
+      "failure_mode": "bounds_lost",
+      "raw_tts_pitfall": "PDF text layers often read '0' and '+∞' out of order or skip the integral symbol entirely; 'e^{-x^2}' is read as 'e minus x two'.",
+      "spoken_fr": "L'intégrale de zéro à plus l'infini de exponentielle de moins x au carré, d x, est égale à racine carrée de pi, le tout sur deux.",
+      "spoken_en": "The integral from zero to positive infinity of e to the power of minus x squared, d x, equals the square root of pi, all divided by two."
+    },
+    {
+      "id": "F03",
+      "domain": "Calculus",
+      "difficulty": "Terminale / L1",
+      "latex": "\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1",
+      "failure_mode": "limit_subscript_detached",
+      "raw_tts_pitfall": "Reads 'lim sin x x = 1' with 'x -> 0' moved to the next line or omitted.",
+      "spoken_fr": "La limite, quand x tend vers zéro, de sinus de x sur x, est égale à un.",
+      "spoken_en": "The limit as x approaches zero of sine of x over x equals one."
+    },
+    {
+      "id": "F04",
+      "domain": "Algebra / Series",
+      "difficulty": "Terminale / L1",
+      "latex": "\\sum_{k=0}^{n} q^k = \\frac{1 - q^{n+1}}{1 - q}",
+      "failure_mode": "grouping_ambiguous",
+      "raw_tts_pitfall": "Ambiguous 'one minus q to the n plus one over one minus q' without clarifying numerator/denominator grouping or exponent scope.",
+      "spoken_fr": "La somme, pour k allant de zéro à n, de q puissance k, est égale à la fraction : au numérateur, un moins q puissance n plus un ; au dénominateur, un moins q.",
+      "spoken_en": "The sum for k from zero to n of q to the power of k equals the fraction: one minus q to the power of n plus one, all over one minus q."
+    },
+    {
+      "id": "F05",
+      "domain": "Probability / PASS",
+      "difficulty": "PASS / L1",
+      "latex": "P(A \\mid B) = \\frac{P(B \\mid A)\\,P(A)}{P(B)}",
+      "failure_mode": "conditional_bar_misread",
+      "raw_tts_pitfall": "Vertical bar '|' is read as 'pipe', 'vertical line', or skipped, turning conditional probability into 'P A B'.",
+      "spoken_fr": "La probabilité de A sachant B est égale à la probabilité de B sachant A, multipliée par la probabilité de A, le tout divisé par la probabilité de B.",
+      "spoken_en": "The probability of A given B equals the probability of B given A, times the probability of A, all divided by the probability of B."
+    },
+    {
+      "id": "F06",
+      "domain": "PDE / Physics",
+      "difficulty": "L2 / Prépa",
+      "latex": "\\frac{\\partial u}{\\partial t} = \\alpha \\frac{\\partial^2 u}{\\partial x^2}",
+      "failure_mode": "partial_symbol_and_greek",
+      "raw_tts_pitfall": "Partial derivative '∂' is often dropped or read as 'd'; 'α' becomes 'a' or raw Unicode hex.",
+      "spoken_fr": "La dérivée partielle de u par rapport à t est égale à alpha fois la dérivée partielle seconde de u par rapport à x.",
+      "spoken_en": "The partial derivative of u with respect to t equals alpha times the second partial derivative of u with respect to x."
+    },
+    {
+      "id": "F07",
+      "domain": "Real Analysis",
+      "difficulty": "L1 / Prépa",
+      "latex": "\\forall \\varepsilon > 0,\\ \\exists \\delta > 0,\\ |x - x_0| < \\delta \\Rightarrow |f(x) - f(x_0)| < \\varepsilon",
+      "failure_mode": "quantifiers_and_arrows",
+      "raw_tts_pitfall": "Logic quantifiers '∀', '∃', '⇒' are silent in many standard TTS voices, collapsing the entire definition.",
+      "spoken_fr": "Pour tout epsilon strictement positif, il existe delta strictement positif tel que, si la valeur absolue de x moins x zéro est strictement inférieure à delta, alors la valeur absolue de f de x moins f de x zéro est strictement inférieure à epsilon.",
+      "spoken_en": "For all epsilon greater than zero, there exists delta greater than zero such that the absolute value of x minus x naught less than delta implies the absolute value of f of x minus f of x naught is less than epsilon."
+    },
+    {
+      "id": "F08",
+      "domain": "Analysis",
+      "difficulty": "L1 / Prépa",
+      "latex": "e^x = \\sum_{n=0}^{+\\infty} \\frac{x^n}{n!}",
+      "failure_mode": "factorial_as_exclamation",
+      "raw_tts_pitfall": "Factorial 'n!' is read as an exclamation pause instead of 'n factorial' / 'factorielle n'.",
+      "spoken_fr": "Exponentielle de x est égale à la somme, pour n allant de zéro à plus l'infini, de x puissance n divisé par factorielle n.",
+      "spoken_en": "e to the x equals the sum for n from zero to infinity of x to the n over n factorial."
+    },
+    {
+      "id": "F09",
+      "domain": "Combinatorics",
+      "difficulty": "Terminale / L1",
+      "latex": "\\binom{n}{k} = \\frac{n!}{k!(n-k)!}",
+      "failure_mode": "stacked_binomial",
+      "raw_tts_pitfall": "Stacked '(n above k)' is read as 'n k' or 'open parenthesis n k close parenthesis'.",
+      "spoken_fr": "k parmi n est égal à factorielle n, divisé par le produit de factorielle k par factorielle de n moins k.",
+      "spoken_en": "n choose k equals n factorial divided by the product of k factorial and n minus k factorial."
+    },
+    {
+      "id": "F10",
+      "domain": "Linear Algebra",
+      "difficulty": "L1 / Prépa",
+      "latex": "\\det\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} = ad - bc",
+      "failure_mode": "matrix_flattened",
+      "raw_tts_pitfall": "Flattens 2D matrix into 'a b c d' without indicating rows or columns.",
+      "spoken_fr": "Le déterminant de la matrice deux par deux, première ligne a, b, deuxième ligne c, d, est égal à a fois d moins b fois c.",
+      "spoken_en": "The determinant of the two-by-two matrix with first row a, b and second row c, d equals a times d minus b times c."
+    },
+    {
+      "id": "F11",
+      "domain": "Statistics / PASS",
+      "difficulty": "PASS / L2",
+      "latex": "f(x) = \\frac{1}{\\sigma\\sqrt{2\\pi}} e^{-\\frac{1}{2}\\left(\\frac{x-\\mu}{\\sigma}\\right)^2}",
+      "failure_mode": "deep_nested_exponent",
+      "raw_tts_pitfall": "Deep fraction inside a squared exponent loses scope completely in linear TTS.",
+      "spoken_fr": "f de x est égal à un sur sigma racine carrée de deux pi, multiplié par exponentielle de : moins un demi fois le carré du quotient de x moins mu sur sigma.",
+      "spoken_en": "f of x equals one over sigma times the square root of two pi, multiplied by e to the power of minus one half times the square of x minus mu over sigma."
+    },
+    {
+      "id": "F12",
+      "domain": "Calculus",
+      "difficulty": "L1 / Prépa",
+      "latex": "\\int_{a}^{b} u'(x)v(x)\\,dx = \\left[u(x)v(x)\\right]_{a}^{b} - \\int_{a}^{b} u(x)v'(x)\\,dx",
+      "failure_mode": "prime_and_bracket_bounds",
+      "raw_tts_pitfall": "Reads u'(x) as 'u apostrophe x' or ignores the prime; loses bracket evaluation bounds [a, b].",
+      "spoken_fr": "L'intégrale de a à b de u prime de x fois v de x, d x, est égale à u de x fois v de x pris entre a et b, moins l'intégrale de a à b de u de x fois v prime de x, d x.",
+      "spoken_en": "The integral from a to b of u prime of x times v of x, d x, equals u of x times v of x evaluated from a to b, minus the integral from a to b of u of x times v prime of x, d x."
+    },
+    {
+      "id": "F13",
+      "domain": "Signal Processing / Physics",
+      "difficulty": "L3 / Prépa",
+      "latex": "\\hat{f}(\\xi) = \\int_{-\\infty}^{+\\infty} f(x)\\,e^{-2i\\pi x\\xi}\\,dx",
+      "failure_mode": "accent_and_rare_greek",
+      "raw_tts_pitfall": "Drops the hat accent on 'f̂' and misreads 'ξ' (xi) as unknown symbol or silence.",
+      "spoken_fr": "f chapeau de xi est égal à l'intégrale de moins l'infini à plus l'infini de f de x fois exponentielle de moins deux i pi x xi, d x.",
+      "spoken_en": "f hat of xi equals the integral from minus infinity to plus infinity of f of x times e to the minus two i pi x xi, d x."
+    },
+    {
+      "id": "F14",
+      "domain": "Algebra",
+      "difficulty": "L1",
+      "latex": "\\frac{1}{1 + \\frac{1}{x}}",
+      "failure_mode": "nested_fraction_ambiguity",
+      "raw_tts_pitfall": "Reads '1 over 1 plus 1 over x', which is mathematically indistinguishable from (1/1) + (1/x).",
+      "spoken_fr": "Un divisé par la somme : un plus un sur x.",
+      "spoken_en": "One divided by the quantity: one plus one over x."
+    },
+    {
+      "id": "F15",
+      "domain": "Discrete Math / Logic",
+      "difficulty": "L1",
+      "latex": "A \\cap (B \\cup C) = (A \\cap B) \\cup (A \\cap C)",
+      "failure_mode": "set_operators_dropped",
+      "raw_tts_pitfall": "Reads 'A B C = A B A C' when '∩' and '∪' lack font-to-Unicode mapping in PDF.",
+      "spoken_fr": "A inter, parenthèse B union C, est égal à A inter B, union, A inter C.",
+      "spoken_en": "A intersect the union of B and C equals the union of A intersect B and A intersect C."
+    },
+    {
+      "id": "F16",
+      "domain": "Multivariable Calculus",
+      "difficulty": "L2 / Prépa",
+      "latex": "\\iint_{D} (x^2 + y^2)\\,dx\\,dy",
+      "failure_mode": "double_integral_domain",
+      "raw_tts_pitfall": "Reads '∬' as unknown glyph or single 'f'; detaches domain subscript D.",
+      "spoken_fr": "L'intégrale double sur le domaine D de x au carré plus y au carré, d x d y.",
+      "spoken_en": "The double integral over domain D of x squared plus y squared, d x d y."
+    },
+    {
+      "id": "F17",
+      "domain": "Chemistry / PASS",
+      "difficulty": "PASS / L1",
+      "latex": "\\mathrm{pH} = \\mathrm{p}K_a + \\log_{10}\\!\\left(\\frac{[\\mathrm{A}^-]}{[\\mathrm{AH}]}\\right)",
+      "failure_mode": "chemical_charges_and_brackets",
+      "raw_tts_pitfall": "Reads '[A⁻]' as 'bracket A dash' instead of concentration of conjugate base A minus.",
+      "spoken_fr": "Le pH est égal au pKa plus le logarithme décimal du rapport de la concentration en base A moins sur la concentration en acide AH.",
+      "spoken_en": "pH equals pKa plus the base-ten logarithm of the concentration of A minus divided by the concentration of A H."
+    },
+    {
+      "id": "F18",
+      "domain": "Quantum Mechanics",
+      "difficulty": "L3 / M1",
+      "latex": "i\\hbar\\frac{\\partial \\psi}{\\partial t} = \\hat{H}\\psi",
+      "failure_mode": "hbar_and_operator_hat",
+      "raw_tts_pitfall": "'ℏ' (h-bar) and 'Ĥ' (H-hat) are misread or omitted; 'ψ' (psi) is often dropped.",
+      "spoken_fr": "i h barre fois la dérivée partielle de psi par rapport au temps est égale à l'opérateur H chapeau appliqué à psi.",
+      "spoken_en": "i h-bar times the partial derivative of psi with respect to t equals the Hamiltonian operator H hat acting on psi."
+    },
+    {
+      "id": "F19",
+      "domain": "Physics / Geometry",
+      "difficulty": "L1 / Prépa",
+      "latex": "\\|\\vec{u} \\times \\vec{v}\\| = \\|\\vec{u}\\|\\,\\|\\vec{v}\\|\\sin\\theta",
+      "failure_mode": "norms_and_vectors",
+      "raw_tts_pitfall": "Double bars '‖' and vector arrows disappear; '×' is read as letter 'x'.",
+      "spoken_fr": "La norme du produit vectoriel du vecteur u par le vecteur v est égale à la norme du vecteur u fois la norme du vecteur v fois sinus de thêta.",
+      "spoken_en": "The norm of the cross product of vector u and vector v equals the norm of vector u times the norm of vector v times sine of theta."
+    },
+    {
+      "id": "F20",
+      "domain": "Computer Science / Algorithms",
+      "difficulty": "L2 / Prépa",
+      "latex": "T(n) = 2T\\!\\left(\\frac{n}{2}\\right) + O(n\\log n)",
+      "failure_mode": "asymptotic_and_nested_call",
+      "raw_tts_pitfall": "Reads 'O(n log n)' as 'zero n log n' and conflates '2T(n/2)' with '2 T n over 2'.",
+      "spoken_fr": "T de n est égal à deux fois T de n sur deux, plus grand O de n log n.",
+      "spoken_en": "T of n equals two times T of n over two, plus big O of n log n."
+    }
+  ]
+}
