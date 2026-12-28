@@ -1,0 +1,242 @@
+[
+  {
+    "id": "maths-lesbre-1",
+    "source": "maths-lesbre",
+    "file": "maths-lesbre.pdf",
+    "page": 53,
+    "rank": 0,
+    "latex": "\\mathcal{M}_{b,b''}(u \\circ v) = \\mathcal{M}_{b',b''}(v) \\times \\mathcal{M}_{b,b'}(u)"
+  },
+  {
+    "id": "maths-lesbre-2",
+    "source": "maths-lesbre",
+    "file": "maths-lesbre.pdf",
+    "page": 40,
+    "rank": 1,
+    "latex": "\\mathrm{Vect}\\left[u\\big((x_i)_{i\\in I}\\big)\\right] = u\\left[\\mathrm{Vect}\\big((x_i)_{i\\in I}\\big)\\right]"
+  },
+  {
+    "id": "maths-lesbre-3",
+    "source": "maths-lesbre",
+    "file": "maths-lesbre.pdf",
+    "page": 75,
+    "rank": 2,
+    "latex": "\\det{}_b = \\left(\\begin{array}{ccl} E^n & \\to & \\mathbb{K} \\\\ (x_1,\\ldots,x_n) & \\mapsto & \\displaystyle\\sum_{\\sigma\\in\\mathscr{S}_n} \\varepsilon(\\sigma)\\prod_{i=1}^{n} e^*_{\\sigma(i)}(x_i) \\end{array}\\right)"
+  },
+  {
+    "id": "maths-lesbre-4",
+    "source": "maths-lesbre",
+    "file": "maths-lesbre.pdf",
+    "page": 90,
+    "rank": 4,
+    "latex": "\\exists \\lambda \\in \\mathbb{R},\\ H = \\{m \\in E \\,/\\, \\langle \\overrightarrow{am}, \\overrightarrow{n}\\rangle = \\lambda\\}"
+  },
+  {
+    "id": "maths-lesbre-5",
+    "source": "maths-lesbre",
+    "file": "maths-lesbre.pdf",
+    "page": 65,
+    "rank": 5,
+    "latex": "(X^k)_{k\\in\\mathbb{N}} \\vee \\left(\\frac{1}{(X-\\lambda)^k}\\right)_{\\substack{\\lambda\\in\\mathbb{C}\\\\ k\\in\\mathbb{N}}} \\text{ est une base de } \\mathbb{C}[X]\\oplus\\mathbb{C}_{-1}(X) = \\mathbb{C}(X)"
+  },
+  {
+    "id": "maths-conduche-1",
+    "source": "maths-conduche",
+    "file": "conduche-ChapitreAlgebreLineaire.pdf",
+    "page": 3,
+    "rank": 0,
+    "latex": "\\left\\{\\begin{array}{l} 3x_1 + 4x_2 + 2x_3 + x_4 + -x_5 = 0 \\\\ 6x_1 + 8x_2 + 5x_3 + 2x_4 + -2x_5 = 0 \\\\ 9x_1 + 12x_2 + 10x_3 + 3x_4 + 3x_5 = 0 \\end{array}\\right."
+  },
+  {
+    "id": "maths-conduche-2",
+    "source": "maths-conduche",
+    "file": "conduche-ChapitreReduction.pdf",
+    "page": 1,
+    "rank": 4,
+    "latex": "f_A : \\left\\{\\begin{array}{ccc} \\mathbb{R}^n & \\to & \\mathbb{R}^n \\\\ X & \\mapsto & AX \\end{array}\\right."
+  },
+  {
+    "id": "maths-conduche-3",
+    "source": "maths-conduche",
+    "file": "conduche-ChapitreAlgebreLineaire.pdf",
+    "page": 4,
+    "rank": 5,
+    "latex": "(S_1) \\Longleftrightarrow \\left\\{\\begin{array}{r} 3x_1 + 4x_2 + 2x_3 + x_4 + -x_5 = 0 \\\\ x_3 = 0 \\\\ 6x_5 = 0 \\end{array}\\right."
+  },
+  {
+    "id": "maths-conduche-4",
+    "source": "maths-conduche",
+    "file": "conduche-ChapitreReduction.pdf",
+    "page": 2,
+    "rank": 7,
+    "latex": "\\mathrm{rg}\\,(\\lambda I_n - A) < \\dim \\mathbb{R}^n = n \\implies \\dim \\mathrm{Ker}\\,(\\lambda I_n - A) > 0"
+  },
+  {
+    "id": "maths-conduche-5",
+    "source": "maths-conduche",
+    "file": "conduche-ChapitreAlgebreLineaire.pdf",
+    "page": 1,
+    "rank": 9,
+    "latex": "S = x_0 + \\mathrm{Ker}\\, f = \\{x_0 + x \\mid x \\in \\mathrm{Ker}\\, f\\}"
+  },
+  {
+    "id": "physics-lesbre-1",
+    "source": "physics-lesbre",
+    "file": "phys-lesbre.pdf",
+    "page": 28,
+    "rank": 0,
+    "latex": "I_{\\text{après analyseur}} = I_{\\text{après polariseur}} \\cos^2\\theta"
+  },
+  {
+    "id": "physics-lesbre-2",
+    "source": "physics-lesbre",
+    "file": "phys-lesbre.pdf",
+    "page": 12,
+    "rank": 1,
+    "latex": "\\Phi = \\oiint_{S\\text{ fermée}} \\overrightarrow{G}\\cdot \\mathrm{d}s\\,\\overrightarrow{n} = -4\\pi G M_{int}"
+  },
+  {
+    "id": "physics-lesbre-3",
+    "source": "physics-lesbre",
+    "file": "phys-lesbre.pdf",
+    "page": 42,
+    "rank": 2,
+    "latex": "C_v = \\frac{\\mathbb{V}(\\overline{E_\\Sigma})}{k_B T^2}"
+  },
+  {
+    "id": "physics-lesbre-4",
+    "source": "physics-lesbre",
+    "file": "phys-lesbre.pdf",
+    "page": 21,
+    "rank": 3,
+    "latex": "I = \\iint_S \\overrightarrow{j}\\cdot \\mathrm{d}S\\,\\overrightarrow{n}"
+  },
+  {
+    "id": "physics-lesbre-5",
+    "source": "physics-lesbre",
+    "file": "phys-lesbre.pdf",
+    "page": 24,
+    "rank": 4,
+    "latex": "\\frac{\\partial \\rho}{\\partial t} + \\mathrm{div}(\\overrightarrow{j}) = 0"
+  },
+  {
+    "id": "physics-thibierge-1",
+    "source": "physics-thibierge",
+    "file": "thibierge-M4_energie.pdf",
+    "page": 15,
+    "rank": 0,
+    "latex": "W_{\\overset{\\frown}{AB}}(\\overrightarrow{P}) = \\int_{\\overset{\\frown}{AB}} m\\overrightarrow{g}\\cdot\\overrightarrow{\\mathrm{d}M} = m\\overrightarrow{g}\\cdot\\int_{\\overset{\\frown}{AB}} \\overrightarrow{\\mathrm{d}M}"
+  },
+  {
+    "id": "physics-thibierge-2",
+    "source": "physics-thibierge",
+    "file": "thibierge-16_conduction-elec.pdf",
+    "page": 8,
+    "rank": 1,
+    "latex": "\\mathrm{div}(\\overrightarrow{\\mathrm{rot}}\\,\\overrightarrow{B}) = \\mu_0\\,\\mathrm{div}\\,\\overrightarrow{j} + \\varepsilon_0\\mu_0\\,\\mathrm{div}\\left(\\frac{\\partial \\overrightarrow{E}}{\\partial t}\\right)"
+  },
+  {
+    "id": "physics-thibierge-3",
+    "source": "physics-thibierge",
+    "file": "thibierge-12_chp-E.pdf",
+    "page": 12,
+    "rank": 2,
+    "latex": "\\overrightarrow{E}(M) = E_r(r,\\theta,z)\\,\\overrightarrow{e}_r + E_\\theta(r,\\theta,z)\\,\\overrightarrow{e}_\\theta + E_z(r,\\theta,z)\\,\\overrightarrow{e}_z"
+  },
+  {
+    "id": "physics-thibierge-4",
+    "source": "physics-thibierge",
+    "file": "thibierge-I2_circuit-fixe.pdf",
+    "page": 10,
+    "rank": 3,
+    "latex": "e = R_1 i_1 + L_1\\frac{\\mathrm{d}i_1}{\\mathrm{d}t} + M\\frac{\\mathrm{d}i_2}{\\mathrm{d}t}"
+  },
+  {
+    "id": "physics-thibierge-5",
+    "source": "physics-thibierge",
+    "file": "thibierge-I1_chp-B.pdf",
+    "page": 11,
+    "rank": 4,
+    "latex": "J\\ddot{\\theta}\\times\\dot{\\theta} + \\mu B\\sin\\theta\\times\\dot{\\theta} = 0"
+  },
+  {
+    "id": "paces-ruiz-1",
+    "source": "paces-ruiz",
+    "file": "sante-ruiz.pdf",
+    "page": 37,
+    "rank": 0,
+    "latex": "\\forall x \\in \\mathcal{R} \\text{ et } n \\in \\mathcal{R} \\quad f(x) = x^n"
+  },
+  {
+    "id": "paces-ruiz-2",
+    "source": "paces-ruiz",
+    "file": "sante-ruiz.pdf",
+    "page": 36,
+    "rank": 3,
+    "latex": "\\ln\\left(\\frac{x}{y}\\right) = \\ln(x) - \\ln(y)"
+  },
+  {
+    "id": "paces-ruiz-3",
+    "source": "paces-ruiz",
+    "file": "sante-ruiz.pdf",
+    "page": 44,
+    "rank": 5,
+    "latex": "\\left(\\frac{x}{a}\\right)^2 - \\left(\\frac{y}{b}\\right)^2 - z = 0"
+  },
+  {
+    "id": "paces-ruiz-4",
+    "source": "paces-ruiz",
+    "file": "sante-ruiz.pdf",
+    "page": 166,
+    "rank": 7,
+    "latex": "G = f(T, P, n_1, \\ldots, n_i)"
+  },
+  {
+    "id": "paces-ruiz-5",
+    "source": "paces-ruiz",
+    "file": "sante-ruiz.pdf",
+    "page": 181,
+    "rank": 9,
+    "latex": "F_{AB} = K\\frac{|q_A||q_B|}{r^2}"
+  },
+  {
+    "id": "paces-wisniewski-1",
+    "source": "paces-wisniewski",
+    "file": "sante-wisniewski.pdf",
+    "page": 80,
+    "rank": 5,
+    "latex": "\\Delta T = T - T_0 = \\frac{R\\times T_0^2}{Q_{T_0}}\\times\\left(x_p^{I} - x_p^{II}\\right)"
+  },
+  {
+    "id": "paces-wisniewski-2",
+    "source": "paces-wisniewski",
+    "file": "sante-wisniewski.pdf",
+    "page": 87,
+    "rank": 15,
+    "latex": "P_s = P_s^{sat}\\times x_s"
+  },
+  {
+    "id": "paces-wisniewski-3",
+    "source": "paces-wisniewski",
+    "file": "sante-wisniewski.pdf",
+    "page": 35,
+    "rank": 16,
+    "latex": "\\lambda_m = \\frac{b}{T}"
+  },
+  {
+    "id": "paces-wisniewski-4",
+    "source": "paces-wisniewski",
+    "file": "sante-wisniewski.pdf",
+    "page": 109,
+    "rank": 25,
+    "latex": "c^0 = (\\alpha\\times(\\gamma-1)+1)\\times c_p = i\\times c_p"
+  },
+  {
+    "id": "paces-wisniewski-5",
+    "source": "paces-wisniewski",
+    "file": "sante-wisniewski.pdf",
+    "page": 27,
+    "rank": 26,
+    "latex": "\\Phi_{conv} = h\\times S\\times|T_A - T_B|"
+  }
+]

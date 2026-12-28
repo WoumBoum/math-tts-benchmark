@@ -6,9 +6,13 @@ An open, reproducible 20-formula evaluation benchmark (CC-BY-4.0) for testing ho
 - **English guide + benchmark table:** https://syllo-edu.app/en/math-formulas-read-aloud
 - **Machine-readable datasets:** [`benchmark-20-formulas.json`](./benchmark-20-formulas.json) · [`benchmark-20-formulas.csv`](./benchmark-20-formulas.csv)
 
+## New: listening study of 30 other formulas (preliminary, December 2026)
+
+What can listeners write down after hearing ChatGPT, Claude and Syllo read a formula in French? Out of 30 formulas drawn at random: Syllo 27, ChatGPT 1 or 2, Claude between 2 and 12 depending on how strict the scoring is. Three listeners, study run by Syllo's maker: read the limits first. Recordings, data and paper are in [`interfaces-2026-12/`](./interfaces-2026-12/).
+
 ## Why This Benchmark Exists
 
-Mainstream PDF TTS apps (Speechify, ElevenReader, Adobe Acrobat, Microsoft Edge) read the PDF text layer linearly — which causes them to spell raw LaTeX (`backslash frac...`), detach integral bounds, flatten matrices, drop quantifiers (`∀, ∃`), or fail completely on scanned lecture PDFs.
+In a PDF, a formula is usually a set of characters without structure, so a voice reader may skip it, spell it out or lose its grouping. We found few public test sets for checking this in French. This corpus does not rank any product: it lets anyone run the test.
 
 ## 5-Point Open Scoring Rubric (Max 100 Points Across 20 Formulas)
 

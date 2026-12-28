@@ -1,0 +1,212 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{fontspec}
+\usepackage[french,english]{babel}
+\usepackage{amsmath,amssymb,mathrsfs}
+\usepackage{graphicx,booktabs,longtable,array,xcolor,microtype,enumitem,caption}
+\usepackage{tikz}
+\usepackage[hidelinks,pdftitle={Can You Write It Down? What Listeners Hear When ChatGPT, Claude and Syllo Read Formulas Aloud in French (preliminary results, version 1)},pdfauthor={Syllo Edu}]{hyperref}
+\urlstyle{same}
+\setlist{itemsep=2pt,topsep=4pt}
+\captionsetup{font=small,labelfont=bf}
+\providecommand{\oiint}{\mathop{\vcenter{\hbox{\ooalign{$\displaystyle\iint$\cr\hidewidth$\circ$\hidewidth}}}}\nolimits}
+\newcommand{\sure}{\tikz[baseline=-.6ex]\fill (0,0) circle (.95mm);}
+\newcommand{\guess}{\tikz[baseline=-.6ex]\draw[line width=.3mm] (0,0) circle (.85mm);}
+\newcommand{\fail}{\textcolor{black!70}{--}}
+\newsavebox{\fbx}
+\newcommand{\fit}[1]{\sbox{\fbx}{\small #1}\ifdim\wd\fbx>9.4cm\resizebox{9.4cm}{!}{\usebox{\fbx}}\else\usebox{\fbx}\fi}
+\newcommand{\heard}[1]{\foreignlanguage{french}{\emph{#1}}}
+
+\title{Can You Write It Down?\\[4pt]\large What Listeners Hear When ChatGPT, Claude and Syllo\\Read Formulas Aloud in French\\[6pt]\normalsize\textbf{Preliminary results, version 1}}
+\author{Syllo Edu\\\small\url{https://syllo-edu.app}}
+\date{28 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{center}\fbox{\begin{minipage}{.93\linewidth}\small
+\textbf{These results are preliminary.} They come from three listeners, one per recording, and the answer sheets were not kept. We plan a second listening with new listeners, whose sheets will be photographed. We will publish its result whatever it shows, and keep this version available.
+
+\smallskip
+\textbf{Conflict of interest.} We make Syllo, one of the three products tested, and we ran the test. An AI model, Claude, wrote the scripts, transcribed the formulas, audited the transcripts and drafted this paper; its vendor makes another of the products. We publish every recording, answer and script so that readers can check or contradict us.
+\end{minipage}}\end{center}
+
+\begin{abstract}\noindent
+Students can now have an AI assistant read an answer aloud. When the answer contains a formula, is the sound enough to write the formula down? We drew 30 formulas at random from French course documents in mathematics, physics and first-year health studies, all written by people unconnected with us. We displayed each one in ChatGPT, Claude and Syllo, and recorded what each product said. Three listeners heard 30 recordings each, without being told which product was speaking. They recovered \textbf{29 of 30} formulas from Syllo, \textbf{2 of 30} from Claude and \textbf{1 of 30} from ChatGPT. Two of the Syllo readings they accepted do not say what the source says; without them Syllo has \textbf{27 of 30} (90\%, 95\% interval 74 to 97\%). A later check of transcripts suggests the listeners were hard on Claude: five more of its readings look clear and another five borderline. Counting all ten would give Claude 12 of 30, still well below Syllo. These results are preliminary. The study is small, the answer sheets were not kept, and each recording was heard by one person. It concerns default behaviour in French on 23 December 2026, and says nothing about other reading tools.
+\end{abstract}
+
+\begin{otherlanguage}{french}
+\begin{center}\textbf{Résumé}\end{center}
+\begin{quote}\small
+Quand une IA lit une formule à voix haute, peut-on l'écrire sans la voir ? Nous avons tiré au sort 30 formules dans des cours de prépa (maths et physique) et de PACES rédigés par des auteurs sans lien avec nous, puis enregistré leur lecture par ChatGPT, Claude et Syllo. Trois auditeurs, sans savoir quelle application parlait, ont retrouvé 29 formules sur 30 avec Syllo, 2 avec Claude et 1 avec ChatGPT. Deux lectures de Syllo acceptées par les auditeurs contiennent une erreur : le chiffre strict est de 27 sur 30. Une vérification des transcriptions suggère que Claude mérite mieux que 2 : jusqu'à 12 sur 30 dans l'hypothèse la plus généreuse. Ces résultats sont préliminaires : une seconde écoute avec de nouveaux auditeurs est prévue. L'étude est petite et réalisée par l'éditeur de Syllo ; toutes les données sont publiées.
+\end{quote}
+\end{otherlanguage}
+
+\section{Question}
+
+A formula on a page has two dimensions; speech has one. A voice has to say where a fraction ends, what is an index and what is an exponent, and which symbols are vectors. If it does not, a student who is listening while walking, or who cannot see the page, loses the formula.
+
+We compare \emph{products}, not language models. Syllo did not train a model. It is an interface that prepares a spoken version of an answer before sending it to a voice. ChatGPT and Claude are general assistants with a ``Read aloud'' button. Our question is practical: \textbf{after hearing the formula, can a listener write it down?}
+
+\section{Related work}
+
+This is an old problem. Raman's AsTeR rendered technical documents as audio in 1994~\cite{raman}. MathSpeak~\cite{mathspeak} and ClearSpeak~\cite{clearspeak} are rule sets for speaking mathematics; the open-source Speech Rule Engine~\cite{sre} implements both. MathCAT~\cite{mathcat} brings mathematical speech to screen readers.
+
+Among recent studies, MathReader~\cite{mathreader} compares a recognition-and-speech pipeline with Microsoft Edge and Adobe Acrobat. Roychowdhury et al.~\cite{roy} run listening tests on text-to-speech models. Volbach and Schlippe~\cite{volbach} evaluate how language models verbalise 120 English formulas. Our study is smaller. It looks at what consumer assistants actually play to a student, in French.
+
+\section{Method}
+
+The protocol was committed to our version history on 23 December 2026, before any of the 30 formulas was played. That date rests on our own repository, not on an independent registry. Section~\ref{sec:dev} lists every departure from it.
+
+\paragraph{Formulas.} We used six sources, five formulas each (Table~\ref{tab:sources}). Pages were visited in an order fixed by a cryptographic hash of the document and page number, so nobody chose them. On each page we took the first eligible displayed formula. Thirty-three pages were passed over and logged with the reason. Formulas were copied as printed. Four details of the rule were settled after seeing the pages, but before any recording.
+
+\begin{table}[ht]\centering\small
+\caption{Sources of the formulas. PACES was the French first year of health studies.}\label{tab:sources}
+\begin{tabular}{@{}lll@{}}\toprule
+Label & Author & Document \\\midrule
+Maths A & Dorian Lesbre & MPSI mathematics notes \\
+Maths B & Denis Conduché & PC mathematics courses \\
+Physics A & Dorian Lesbre & MP* physics and chemistry notes \\
+Physics B & Étienne Thibierge & Physics course handouts \\
+PACES A & Thierry Ruiz & UE3A, Montpellier, 2019--2020 \\
+PACES B & Christelle Wisniewski & UE3A, Montpellier, 2019--2020 \\\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Products.} All three interfaces were set to French, on accounts belonging to Syllo's founder: ChatGPT (web, free plan, Read Aloud button, voice \emph{Rivage}), Claude (web, free plan, Read Aloud button, default voice) and Syllo (web, \emph{Tout inclus} plan, default French voice \emph{Marc}, using DeepSeek V4.1 Flash). Syllo was therefore on a paid plan and the other two on free plans. Syllo reads its answers automatically. It opens a new discussion for each request, whereas ChatGPT and Claude received the 30 requests in one conversation.
+
+\paragraph{Task.} Each product received the same message, in the same order:
+\begin{quote}\small\foreignlanguage{french}{Recopie exactement la phrase suivante, formule comprise, sans rien ajouter : « Voici la formule : \textup{[formula in LaTeX]} »}\end{quote}
+This keeps the text on screen the same, so that only the reading differs. No product was told that its answer would be read aloud. We recorded the computer's sound output directly and kept the first complete recording.
+
+\paragraph{Listening.} Three students, classmates of Syllo's founder, each heard 30 recordings: every formula once, ten from each product, in shuffled order. The page did not name the products. Listeners could replay a recording. All three agreed to have their answers published without their names. They wrote each formula on paper and chose one of three answers: \emph{yes, without hesitation}; \emph{yes, but I guessed}; \emph{no}.
+
+\paragraph{Scoring.} A ``no'' counts as a failure. The group then compared every ``yes'' with the source formula, on pages that again did not name the product. \emph{Correct} means the same mathematics, however it is written. We report 95\% Wilson intervals and exact paired (McNemar) tests by formula.
+
+\section{Results}
+
+\begin{table}[ht]\centering\small
+\caption{Formulas recovered, out of 30 per product.}\label{tab:main}
+\begin{tabular}{@{}lccc@{}}\toprule
+ & ChatGPT & Claude & Syllo \\\midrule
+Listener's answer: without hesitation / guessed / no & 0 / 5 / 25 & 0 / 5 / 25 & 27 / 2 / 1 \\
+\textbf{Correct, as scored by the listeners} & \textbf{1} & \textbf{2} & \textbf{29} \\
+\quad 95\% interval & 1 to 17\% & 2 to 21\% & 83 to 99\% \\
+Correct, without two faulty Syllo readings & 1 & 2 & \textbf{27} \\
+\quad 95\% interval & 1 to 17\% & 2 to 21\% & 74 to 97\% \\\bottomrule
+\end{tabular}
+\end{table}
+
+The gap is large (Table~\ref{tab:main}). The three successes of ChatGPT and Claude were all guesses. No formula was recovered from ChatGPT or Claude and missed with Syllo. With the strict Syllo count, 26 formulas were recovered from Syllo only and none from ChatGPT only ($p<0.001$); against Claude the split is 25 to 0 ($p<0.001$). Syllo's strict successes were spread over all six sources, from 3 to 5 out of 5.
+
+\subsection{Were the listeners fair to each product?}\label{sec:audit}
+
+We checked the scores against automatic transcripts, in both directions. This was done after we knew which product was which.
+
+\textbf{Two Syllo readings were accepted but are wrong.} For $c^0=(\alpha\times(\gamma-1)+1)\times c_p=i\times c_p$, the transcript has \heard{c indice 0} (c \emph{sub} 0) instead of a superscript. For $\mathbb{C}_{-1}(X)$, Syllo replaces the symbol with an explanation, ``fractions with a simple pole at $-1$'', which is not what it means. Four automatic transcriptions out of four agree in each case. We remove both from the strict count.
+
+\textbf{Several Claude readings were rejected but look usable.} For $\lambda_m=b/T$, Claude's transcript is \heard{lambda m égale b divisé par t}. The listener answered ``no''. We find five such clear cases, and five borderline ones where the symbols are present but the grouping or the position of an index is lost. For ChatGPT we find no clear case and one borderline. We do not know why the listeners rejected the clear ones: the voice, the pace or the surrounding recordings may have played a part, and transcripts tidy up what was really said.
+
+\begin{figure}[ht]\centering
+\begin{tikzpicture}[x=.088cm,y=.82cm]
+\foreach \x in {0,20,...,100}{\draw[black!15] (\x,.4)--(\x,-6.5);\node[font=\footnotesize,text=black!65] at (\x,-6.9){\x\%};}
+\newcommand{\pt}[5]{\node[anchor=east,font=\small] at (-3,-#1){#2};\draw[line width=.5mm,black!50] (#4,-#1)--(#5,-#1);\fill[#3] (\px,-#1) circle (1.3mm);}
+\def\px{3.3}\pt{0}{ChatGPT, listeners}{black!60}{.6}{16.7}\node[font=\small,anchor=west] at (102,0){1 / 30};
+\def\px{6.7}\pt{1}{ChatGPT, most generous}{black!60}{1.8}{21.3}\node[font=\small,anchor=west] at (102,-1){2 / 30};
+\def\px{6.7}\pt{2}{Claude, listeners}{black!60}{1.8}{21.3}\node[font=\small,anchor=west] at (102,-2){2 / 30};
+\def\px{23.3}\pt{3}{Claude, with clear cases}{black!60}{11.8}{40.9}\node[font=\small,anchor=west] at (102,-3){7 / 30};
+\def\px{40}\pt{4}{Claude, most generous}{black!60}{24.6}{57.7}\node[font=\small,anchor=west] at (102,-4){12 / 30};
+\def\px{90}\pt{5}{\textbf{Syllo, strict}}{blue!65!black}{74.4}{96.5}\node[font=\small,anchor=west] at (102,-5){\textbf{27 / 30}};
+\def\px{96.7}\pt{6}{\textbf{Syllo, listeners}}{blue!65!black}{83.3}{99.4}\node[font=\small,anchor=west] at (102,-6){29 / 30};
+\end{tikzpicture}
+\caption{Share of formulas recovered, with 95\% intervals. ``Most generous'' adds every clear and borderline case from our transcript audit.}\label{fig:main}
+\end{figure}
+
+Figure~\ref{fig:main} shows how much this matters. In the reading most favourable to Claude and least favourable to Syllo, the score is 12 against 27. Sixteen formulas are then recovered from Syllo only and one from Claude only ($p<0.001$). \textbf{The ranking holds, but Claude's true score may be well above 2 out of 30, and we would not quote that figure alone.}
+
+\subsection{What goes wrong}
+
+Table~\ref{tab:ex} gives four examples, including one where Claude is right and Syllo is wrong. The most common problem in ChatGPT and Claude appears to be that parts of the LaTeX source reach the voice: listeners hear fragments of commands such as \texttt{\textbackslash overrightarrow}, \texttt{\textbackslash iint} or \texttt{\textbackslash times}. Accents, integrals and systems suffer most. ChatGPT also dropped or changed symbols in short formulas. When a formula has only letters, indices and simple operations, Claude often reads it well.
+
+\begin{table}[ht]\centering\small
+\caption{Automatic transcripts, shortened to the formula. Transcripts are unreliable on formulas; the recordings are the reference.}\label{tab:ex}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{4cm}>{\raggedright\arraybackslash}p{4cm}>{\raggedright\arraybackslash}p{4.3cm}@{}}\toprule
+Formula & ChatGPT & Claude & Syllo \\\midrule
+$\Phi_{conv}=h\times S\times|T_A-T_B|$ & \heard{$\Phi$ convexe égale H tam S tam TA moins TB} & \heard{dollar dollar anti-slash fi-conv égale h anti-slash times s anti-slash times ta tb dollar dollar} & \heard{phi majuscule indice conv égale h fois s fois la valeur absolue de t indice a moins t indice b} \\
+$\frac{\partial\rho}{\partial t}+\mathrm{div}(\overrightarrow{j})=0$ & \heard{La partielle div de Rho par div de J égale 0} & \heard{de rond Rho divisé par de rond T plus div overwrite arrow J égale 0} & \heard{la dérivée partielle de $\rho$ par rapport à t plus la divergence du vecteur j égale 0} \\
+$\lambda_m=\frac{b}{T}$ & \heard{Lambda M égale BRT, 3 points} & \heard{lambda m égale b divisé par t} & \heard{lambda indice m égale b sur t} \\
+$c^0=\ldots=i\times c_p$ (start) & \heard{C square o égale\ldots} & \heard{C puissance 0 égale\ldots} & \heard{c indice 0 égale\ldots} \emph{(wrong)} \\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Where Syllo fails}
+
+\begin{itemize}
+\item \textbf{It confused a superscript with an index}, and \textbf{it invented a meaning} for a notation it did not know. The second error is the more serious: it sounds confident, and the listener accepted it.
+\item \textbf{One formula was not recovered:} $\Delta T=T-T_0=\frac{R\times T_0^2}{Q_{T_0}}\times(x_p^{I}-x_p^{II})$, with stacked indices and exponents.
+\item \textbf{It refused twice.} For two formulas it first answered that the sentence was not in the open document. The protocol allows one repeat for every product, and it read both formulas on the second attempt. ChatGPT needed no repeat; Claude needed one, for a formula shown as raw code both times.
+\item \textbf{It sometimes leaves out vector arrows.} In $\mathrm{div}(\overrightarrow{\mathrm{rot}}\,\overrightarrow{B})=\ldots$ it does not say that $B$, $j$ and $E$ are vectors. The listeners accepted it because a divergence implies a vector.
+\end{itemize}
+
+\section{Departures from the protocol}\label{sec:dev}
+
+\begin{enumerate}
+\item \textbf{The answer sheets were not kept.} The correction rests on what the group remembered, not on the written formulas. This is the main weakness of the study.
+\item \textbf{Scoring was not fully blind.} The pages did not name the products, but voices are recognisable. Syllo's founder took no part in the group's discussions, but collected the scores and had seen the listeners' answers totalled by product before the correction.
+\item \textbf{We did not record who corrected which set.}
+\item \textbf{The strict count and the transcript audit were added after the results were known.} The protocol says transcripts alone never decide a result. Here they only lower Syllo's score or raise the others'.
+\item \textbf{The planned secondary marks} (code read aloud, wrong language, missing symbols, unclear grouping) were not collected blind, so we give examples rather than counts.
+\item \textbf{Recording incidents.} One ChatGPT recording stopped too early and was replayed in full. One Syllo recording was recovered from the continuous capture. The recording log describes both.
+\end{enumerate}
+
+\section{Limits}
+
+\begin{itemize}
+\item \textbf{Three listeners, one per recording.} We cannot separate a hard recording from a strict listener. The intervals reflect the number of formulas, not differences between people.
+\item \textbf{The listeners know the founder.}
+\item \textbf{The formulas were transcribed by an AI model} from page images, and no person has yet checked them all against the PDFs. The same text went to every product, so a slip would affect all three.
+\item \textbf{One day, one language, one voice each.} Products change. Results in English, with other voices or paid ChatGPT and Claude plans may differ.
+\item \textbf{Default behaviour only.} We did not ask ChatGPT or Claude to write the formula in words first. In an earlier internal test on 20 other formulas, scored by AI judges on text rather than sound, a flagship GPT model asked for ``only the spoken sentence'' gave a perfect reading 91\% of the time, ahead of Syllo as configured then (80\% at best). A student willing to ask can probably close much of the gap measured here.
+\item \textbf{Three products only.} We did not test Speechify, ElevenReader, NaturalReader, Microsoft Edge, Adobe Acrobat, or screen readers with MathCAT. Nothing here ranks them.
+\end{itemize}
+
+\section{Conclusion}
+
+On 30 formulas drawn from other people's courses, listeners could write down most of what Syllo read and little of what the ChatGPT and Claude ``Read aloud'' buttons played by default in French. The size of the gap is uncertain, mostly because of how Claude was scored. Its direction survives every check we could make on these data; the second listening will test it on new people. The likely reason is simple: Syllo turns the formula into words before the voice starts. General assistants could do the same, and we hope they will.
+
+For students, the advice is free. Before pressing ``Read aloud'', ask the assistant to \emph{write the formula in words, with no symbols}.
+
+\section*{Data and reproduction}
+
+The recordings, listening pages, product key, answers, corrections, transcripts, incident log and scoring script are public, in the folder \texttt{interfaces-2026-12} of our repository:
+\begin{center}\url{https://github.com/WoumBoum/math-tts-benchmark}\end{center}
+\noindent Running \texttt{node score.mjs} recomputes every score. Course PDFs are not redistributed; their addresses and hashes are listed. Syllo's internal instructions are proprietary and not included. Replications, including ones that make Syllo look worse, are welcome.
+
+{\small
+\begin{thebibliography}{9}
+\bibitem{raman} T. V. Raman. \emph{Audio System for Technical Readings}. PhD thesis, Cornell University, 1994.
+\bibitem{mathspeak} M. D. Isaacson. Increasing STEM Accessibility in Students with Print Disabilities through MathSpeak. \emph{Journal of Science Education for Students with Disabilities} 14(1), 2009. \href{https://doi.org/10.14448/jsesd.03.0002}{doi:10.14448/jsesd.03.0002}.
+\bibitem{clearspeak} L. Frankel, B. Brownstein, N. Soiffer, E. Hansen. Development and Initial Evaluation of the ClearSpeak Style for Automated Speaking of Algebra. \emph{ETS Research Report Series} 2016(2). \href{https://doi.org/10.1002/ets2.12103}{doi:10.1002/ets2.12103}.
+\bibitem{sre} D. Cervone, P. Krautzberger, V. Sorge. \emph{IEEE CCNC 2016}. \href{https://doi.org/10.1109/ccnc.2016.7444948}{doi:10.1109/ccnc.2016.7444948}. Software: \url{https://github.com/Speech-Rule-Engine/speech-rule-engine}.
+\bibitem{mathcat} N. Soiffer et al. MathCAT. \url{https://daisy.github.io/MathCAT}.
+\bibitem{mathreader} S. Hyeon et al. MathReader: Text-to-Speech for Mathematical Documents. \emph{ICASSP 2025}. \href{https://arxiv.org/abs/2501.07088}{arXiv:2501.07088}.
+\bibitem{roy} S. Roychowdhury et al. Intelligibility of Text-to-Speech Systems for Mathematical Expressions. \emph{Interspeech 2025}. \href{https://arxiv.org/abs/2506.11086}{arXiv:2506.11086}.
+\bibitem{volbach} P. Volbach, T. Schlippe. How Well Can LLMs Verbalize Mathematical Formulas? A Multi-Domain Evaluation. \emph{FLLM 2026}. \href{https://arxiv.org/abs/2610.24917}{arXiv:2610.24917}.
+\end{thebibliography}}
+
+\clearpage
+\appendix
+\section{All 30 formulas and their outcomes}
+
+{\small\noindent \sure\ correct, without hesitation \quad \guess\ correct, guessed \quad \fail\ not recovered\\
+$^{\dagger}$\,accepted by the listeners but wrong in the recording, removed from the strict count\\
+$^{\ast}$\,not recovered, but the transcript looks clear \quad $^{\circ}$\,not recovered, transcript borderline\par}
+\medskip
+\small
+\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{9.5cm}ccc@{}}
+\toprule Source & Formula, as printed & ChatGPT & Claude & Syllo \\\midrule\endhead
+\bottomrule\endfoot
+\input{formulas-table.tex}
+\end{longtable}
+\end{document}

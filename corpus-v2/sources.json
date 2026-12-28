@@ -1,0 +1,208 @@
+{
+  "maths-lesbre": {
+    "group": "maths",
+    "author": "Dorian Lesbre",
+    "documents": [
+      {
+        "file": "maths-lesbre.pdf",
+        "url": "https://www.normalesup.org/~dlesbre/files/Cours_Maths_MPSI.pdf",
+        "sha256": "5e85664720a558d8fc34b0b9b19fb01705967176328ebc4abad4008121625a0e"
+      }
+    ]
+  },
+  "maths-conduche": {
+    "group": "maths",
+    "author": "Denis Conduché",
+    "documents": [
+      {
+        "file": "conduche-CoursFonctions.pdf",
+        "url": "https://www.normalesup.org/~dconduche/prepas/PC/cours/CoursFonctions.pdf",
+        "sha256": "c468a0664bbb2e246d850283c9eb474484c80a517a880f9b8129ef42c95cac93"
+      },
+      {
+        "file": "conduche-CoursSeriesFonctions.pdf",
+        "url": "https://www.normalesup.org/~dconduche/prepas/PC/cours/CoursSeriesFonctions.pdf",
+        "sha256": "be93db68173a83902868edb36fbd4135c25b7cf57b3565b24aaf66a8cd22a925"
+      },
+      {
+        "file": "conduche-ChapitreAlgebreLineaire.pdf",
+        "url": "https://www.normalesup.org/~dconduche/prepas/PC/cours/ChapitreAlgebreLineaire.pdf",
+        "sha256": "d2019acd25e675faa30a87bf39016fdecc9b5cbcc5c4b6be76b7a5453e8d70ae"
+      },
+      {
+        "file": "conduche-ChapitreReduction.pdf",
+        "url": "https://www.normalesup.org/~dconduche/prepas/PC/cours/ChapitreReduction.pdf",
+        "sha256": "bb8944f5fd9159866bb87243217aaa64f9314df1b28c0ac75dbf5c550a6bd970"
+      },
+      {
+        "file": "conduche-ChapitreLoisUsuelles.pdf",
+        "url": "https://www.normalesup.org/~dconduche/prepas/PC/cours/ChapitreLoisUsuelles.pdf",
+        "sha256": "eff1333819debb74a459883fb7f51f21fbe8217ae5f51570b67b162032920027"
+      }
+    ]
+  },
+  "physics-lesbre": {
+    "group": "physics",
+    "author": "Dorian Lesbre",
+    "documents": [
+      {
+        "file": "phys-lesbre.pdf",
+        "url": "https://www.normalesup.org/~dlesbre/files/Cours_Physique_Chimie_MP.pdf",
+        "sha256": "0010ce4fcda575097703e9279d23733a4710e6de1d4b39e21dc1b3f01ea6d2ea"
+      }
+    ]
+  },
+  "physics-thibierge": {
+    "group": "physics",
+    "author": "Étienne Thibierge",
+    "documents": [
+      {
+        "file": "thibierge-E3+M2_oscillateurs.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/E3+M2_oscillateurs_poly-prof.pdf",
+        "sha256": "1472d5aad32cf0780f0236b0b94ffd51781a13f67dc23327dca3f572f7a6f546"
+      },
+      {
+        "file": "thibierge-E4+M5_resonance.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/E4+M5_resonance_poly-prof.pdf",
+        "sha256": "e2fe1f4663f81e96c570ce45eff95f4b9b50bb3d5d92ace9f74da76336c3927f"
+      },
+      {
+        "file": "thibierge-M1_newton.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/M1_newton_poly-prof.pdf",
+        "sha256": "f20ce785cf4997cf0857bd35cdcf2adab293de0d98f8e10c41064ffd65d730e4"
+      },
+      {
+        "file": "thibierge-M3_mvt-circulaires.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/M3_mvt-circulaires_poly-prof.pdf",
+        "sha256": "73536f3bb3f27c1ea5c45b6de11024e2181bf4be3431b9759074409155562a71"
+      },
+      {
+        "file": "thibierge-M4_energie.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/M4_energie_poly-prof.pdf",
+        "sha256": "449e9921cf4f866e0c38c73aa0b3e2daf4c15f54df4f7451fa61b7847d28952b"
+      },
+      {
+        "file": "thibierge-M6_charges.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/M6_charges_poly-prof.pdf",
+        "sha256": "4f727f1eb1cc529f8e7ebcbe596df81dc58ce3146866b515d97b89874cab28c4"
+      },
+      {
+        "file": "thibierge-M7_mvt-1d.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/M7_mvt-1d_poly-prof.pdf",
+        "sha256": "6348f9510e004212f17fdae74270c95e3a6be0bfb75a283466e9016af09b46da"
+      },
+      {
+        "file": "thibierge-M8_forces-centrales.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/M8_forces-centrales_poly-prof.pdf",
+        "sha256": "6c513c0b2862a60a14ab93d3d73bb830e39bbdfa75f70209fb938bc97dfbd5bf"
+      },
+      {
+        "file": "thibierge-M9_solide-rotation.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/M9_solide-rotation_poly-prof.pdf",
+        "sha256": "7e526cdc33fec96cdf66f38be762f459a68d3bc2810e6719b67c4af7dcbc0581"
+      },
+      {
+        "file": "thibierge-T1_intro-thermo.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/T1_intro-thermo_poly-prof.pdf",
+        "sha256": "5a202eaf1a806ff3a46027ace9de95d67d92ffb690ca7b54f60a6fbf4155f88e"
+      },
+      {
+        "file": "thibierge-T2_1er-ppe.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/T2_1er-ppe_poly-prof.pdf",
+        "sha256": "913372ebe18bad932db71b4d16bc5f3b727255ec08242555a0ab29bd0608f201"
+      },
+      {
+        "file": "thibierge-T3_machines.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/T3_machines_poly-prof.pdf",
+        "sha256": "01106567b7d1db024eee3f8c52c196f9fa44110d01660f7f52e4a49c51325ebd"
+      },
+      {
+        "file": "thibierge-T4_2nd-ppe.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/T4_2nd-ppe_poly-prof.pdf",
+        "sha256": "79bb4a0e67b4b78628ce950d15c9be30bd9065cf7f4ab19b8941d5a1ff9381e6"
+      },
+      {
+        "file": "thibierge-T5_chgt-etat.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/T5_chgt-etat_poly-prof.pdf",
+        "sha256": "5bf1276489b68dd7cf7162272fe903738287cc02fc8353a3dea16d73dbe41ad8"
+      },
+      {
+        "file": "thibierge-I1_chp-B.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/I1_chp-B_poly-prof.pdf",
+        "sha256": "7de3d701648a06b90b65d2c3613a49797cc375df28b466e94cc4dafa5ca6ea0e"
+      },
+      {
+        "file": "thibierge-I2_circuit-fixe.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/I2_circuit-fixe_poly-prof.pdf",
+        "sha256": "d1c99e196be1388177c559db4462442442f3fc70c4ae9c22ca1df8d58c36ae83"
+      },
+      {
+        "file": "thibierge-I3_circuit-mvt.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_mpsi/I3_circuit-mvt_poly-prof.pdf",
+        "sha256": "e1b50404b5a04d3521009c172f795cdf9958c0d71e351bb3ba38a51700a22a2b"
+      },
+      {
+        "file": "thibierge-12_chp-E.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_2025/12_chp-E_poly-prof.pdf",
+        "sha256": "02c077b1a23586301316c947de2b1beda87251dc2553403691c1456bcddcb564"
+      },
+      {
+        "file": "thibierge-13_potentiel.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_2025/13_potentiel_poly-prof.pdf",
+        "sha256": "fe3e1baef37e4116132d21222c4cf7ac5321ef2c2c372d358c642329b51a0b4e"
+      },
+      {
+        "file": "thibierge-16_conduction-elec.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_2025/16_conduction-elec_poly-prof.pdf",
+        "sha256": "d11624a22c9e709531e75d7e66ead9b2ee3e9202e18ee0e9ef08be530fdce3d6"
+      },
+      {
+        "file": "thibierge-17_chp-B.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_2025/17_chp-B_poly-prof.pdf",
+        "sha256": "7cf015771af0db898088963ba38ee13800faf4df03c7c6075cca4adae50e1a50"
+      },
+      {
+        "file": "thibierge-18_induction.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_2025/18_induction_poly-prof.pdf",
+        "sha256": "04e49beaf16ffc5e9886bde03690299c385a5f85d9f3df595363ca35c0857f13"
+      },
+      {
+        "file": "thibierge-20_maxwell.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_2025/20_maxwell_poly-prof.pdf",
+        "sha256": "4452bad67fdcbd42eef90df08325355c55a0a623dc787edde98a2e17d74ae463"
+      },
+      {
+        "file": "thibierge-21_OEM-vide.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_2025/21_OEM-vide_poly-prof.pdf",
+        "sha256": "59e392e15ee8da6d01a7ca995061c4fd425a38b8c163bc9248b18160a0105fb2"
+      },
+      {
+        "file": "thibierge-22_OEM-conducteurs.pdf",
+        "url": "https://www.etienne-thibierge.fr/cours_2025/22_OEM-conducteurs_poly-prof.pdf",
+        "sha256": "52efd057165ca517a04cad44bf854e33ac8e679ebc1f5acd7177a9936584268b"
+      }
+    ]
+  },
+  "paces-ruiz": {
+    "group": "paces",
+    "author": "Thierry Ruiz",
+    "documents": [
+      {
+        "file": "sante-ruiz.pdf",
+        "url": "https://scinti.edu.umontpellier.fr/files/2019/10/RUIZ-2019-UE3A.pdf",
+        "sha256": "b1e89651b1cb9d14db390b3f55b80cb1ce972bdd71fd59049af279fd602034d9"
+      }
+    ]
+  },
+  "paces-wisniewski": {
+    "group": "paces",
+    "author": "Christelle Wisniewski",
+    "documents": [
+      {
+        "file": "sante-wisniewski.pdf",
+        "url": "https://scinti.edu.umontpellier.fr/files/2019/10/Wisniewski-2019-UE3A.pdf",
+        "sha256": "475493704afb606feff8b135a0516372358568ff992b85b8eb90ed6d38777434"
+      }
+    ]
+  }
+}

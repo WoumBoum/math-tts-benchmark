@@ -1,0 +1,4 @@
+{"date":"2026-12-27","by":"Claude (AI model, made by the vendor of one of the apps), from automatic transcripts, after unblinding. Not a human judgement.",
+"rule":"Applied to every ChatGPT and Claude reading that did not count as a success. clear: a transcript carries every symbol in the right order and a listener could write the formula, accepting unspoken 'index'. borderline: symbols present, but grouping, index/exponent or one word is lost.",
+"claude":{"clear":["paces-ruiz-1","paces-wisniewski-3","physics-lesbre-1","physics-thibierge-5","maths-conduche-1"],"borderline":["paces-wisniewski-2","paces-wisniewski-4","paces-ruiz-2","paces-ruiz-3","physics-thibierge-4"]},
+"chatgpt":{"clear":[],"borderline":["paces-wisniewski-2"]}}

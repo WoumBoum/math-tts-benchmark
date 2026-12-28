@@ -1,0 +1,458 @@
+{
+  "version-1": [
+    {
+      "n": 1,
+      "id": "physics-lesbre-3",
+      "app": "chatgpt"
+    },
+    {
+      "n": 2,
+      "id": "maths-lesbre-4",
+      "app": "claude"
+    },
+    {
+      "n": 3,
+      "id": "maths-conduche-5",
+      "app": "chatgpt"
+    },
+    {
+      "n": 4,
+      "id": "maths-lesbre-3",
+      "app": "claude"
+    },
+    {
+      "n": 5,
+      "id": "maths-lesbre-5",
+      "app": "chatgpt"
+    },
+    {
+      "n": 6,
+      "id": "maths-conduche-3",
+      "app": "claude"
+    },
+    {
+      "n": 7,
+      "id": "physics-lesbre-2",
+      "app": "syllo"
+    },
+    {
+      "n": 8,
+      "id": "paces-ruiz-1",
+      "app": "syllo"
+    },
+    {
+      "n": 9,
+      "id": "paces-wisniewski-5",
+      "app": "claude"
+    },
+    {
+      "n": 10,
+      "id": "maths-conduche-1",
+      "app": "claude"
+    },
+    {
+      "n": 11,
+      "id": "paces-ruiz-5",
+      "app": "chatgpt"
+    },
+    {
+      "n": 12,
+      "id": "physics-thibierge-1",
+      "app": "chatgpt"
+    },
+    {
+      "n": 13,
+      "id": "physics-lesbre-5",
+      "app": "syllo"
+    },
+    {
+      "n": 14,
+      "id": "paces-wisniewski-4",
+      "app": "chatgpt"
+    },
+    {
+      "n": 15,
+      "id": "physics-thibierge-2",
+      "app": "syllo"
+    },
+    {
+      "n": 16,
+      "id": "physics-thibierge-3",
+      "app": "syllo"
+    },
+    {
+      "n": 17,
+      "id": "physics-thibierge-5",
+      "app": "syllo"
+    },
+    {
+      "n": 18,
+      "id": "paces-ruiz-2",
+      "app": "claude"
+    },
+    {
+      "n": 19,
+      "id": "physics-lesbre-1",
+      "app": "syllo"
+    },
+    {
+      "n": 20,
+      "id": "paces-wisniewski-3",
+      "app": "claude"
+    },
+    {
+      "n": 21,
+      "id": "paces-wisniewski-1",
+      "app": "chatgpt"
+    },
+    {
+      "n": 22,
+      "id": "maths-lesbre-1",
+      "app": "syllo"
+    },
+    {
+      "n": 23,
+      "id": "paces-ruiz-4",
+      "app": "chatgpt"
+    },
+    {
+      "n": 24,
+      "id": "maths-conduche-4",
+      "app": "chatgpt"
+    },
+    {
+      "n": 25,
+      "id": "maths-lesbre-2",
+      "app": "claude"
+    },
+    {
+      "n": 26,
+      "id": "physics-lesbre-4",
+      "app": "syllo"
+    },
+    {
+      "n": 27,
+      "id": "paces-ruiz-3",
+      "app": "chatgpt"
+    },
+    {
+      "n": 28,
+      "id": "paces-wisniewski-2",
+      "app": "claude"
+    },
+    {
+      "n": 29,
+      "id": "maths-conduche-2",
+      "app": "syllo"
+    },
+    {
+      "n": 30,
+      "id": "physics-thibierge-4",
+      "app": "claude"
+    }
+  ],
+  "version-2": [
+    {
+      "n": 1,
+      "id": "physics-lesbre-2",
+      "app": "chatgpt"
+    },
+    {
+      "n": 2,
+      "id": "paces-ruiz-4",
+      "app": "claude"
+    },
+    {
+      "n": 3,
+      "id": "maths-conduche-2",
+      "app": "chatgpt"
+    },
+    {
+      "n": 4,
+      "id": "paces-ruiz-1",
+      "app": "chatgpt"
+    },
+    {
+      "n": 5,
+      "id": "physics-thibierge-5",
+      "app": "chatgpt"
+    },
+    {
+      "n": 6,
+      "id": "paces-wisniewski-2",
+      "app": "syllo"
+    },
+    {
+      "n": 7,
+      "id": "paces-wisniewski-5",
+      "app": "syllo"
+    },
+    {
+      "n": 8,
+      "id": "physics-lesbre-4",
+      "app": "chatgpt"
+    },
+    {
+      "n": 9,
+      "id": "physics-lesbre-5",
+      "app": "chatgpt"
+    },
+    {
+      "n": 10,
+      "id": "maths-lesbre-3",
+      "app": "syllo"
+    },
+    {
+      "n": 11,
+      "id": "paces-wisniewski-4",
+      "app": "claude"
+    },
+    {
+      "n": 12,
+      "id": "maths-conduche-3",
+      "app": "syllo"
+    },
+    {
+      "n": 13,
+      "id": "physics-thibierge-2",
+      "app": "chatgpt"
+    },
+    {
+      "n": 14,
+      "id": "paces-wisniewski-3",
+      "app": "syllo"
+    },
+    {
+      "n": 15,
+      "id": "maths-lesbre-2",
+      "app": "syllo"
+    },
+    {
+      "n": 16,
+      "id": "maths-conduche-4",
+      "app": "claude"
+    },
+    {
+      "n": 17,
+      "id": "physics-lesbre-1",
+      "app": "chatgpt"
+    },
+    {
+      "n": 18,
+      "id": "maths-lesbre-5",
+      "app": "claude"
+    },
+    {
+      "n": 19,
+      "id": "physics-thibierge-1",
+      "app": "claude"
+    },
+    {
+      "n": 20,
+      "id": "physics-lesbre-3",
+      "app": "claude"
+    },
+    {
+      "n": 21,
+      "id": "maths-conduche-1",
+      "app": "syllo"
+    },
+    {
+      "n": 22,
+      "id": "paces-wisniewski-1",
+      "app": "claude"
+    },
+    {
+      "n": 23,
+      "id": "maths-lesbre-1",
+      "app": "chatgpt"
+    },
+    {
+      "n": 24,
+      "id": "paces-ruiz-2",
+      "app": "syllo"
+    },
+    {
+      "n": 25,
+      "id": "maths-lesbre-4",
+      "app": "syllo"
+    },
+    {
+      "n": 26,
+      "id": "physics-thibierge-3",
+      "app": "chatgpt"
+    },
+    {
+      "n": 27,
+      "id": "maths-conduche-5",
+      "app": "claude"
+    },
+    {
+      "n": 28,
+      "id": "paces-ruiz-3",
+      "app": "claude"
+    },
+    {
+      "n": 29,
+      "id": "paces-ruiz-5",
+      "app": "claude"
+    },
+    {
+      "n": 30,
+      "id": "physics-thibierge-4",
+      "app": "syllo"
+    }
+  ],
+  "version-3": [
+    {
+      "n": 1,
+      "id": "paces-ruiz-2",
+      "app": "chatgpt"
+    },
+    {
+      "n": 2,
+      "id": "paces-ruiz-3",
+      "app": "syllo"
+    },
+    {
+      "n": 3,
+      "id": "physics-lesbre-3",
+      "app": "syllo"
+    },
+    {
+      "n": 4,
+      "id": "paces-wisniewski-2",
+      "app": "chatgpt"
+    },
+    {
+      "n": 5,
+      "id": "maths-lesbre-2",
+      "app": "chatgpt"
+    },
+    {
+      "n": 6,
+      "id": "physics-thibierge-2",
+      "app": "claude"
+    },
+    {
+      "n": 7,
+      "id": "maths-conduche-2",
+      "app": "claude"
+    },
+    {
+      "n": 8,
+      "id": "maths-lesbre-3",
+      "app": "chatgpt"
+    },
+    {
+      "n": 9,
+      "id": "paces-wisniewski-1",
+      "app": "syllo"
+    },
+    {
+      "n": 10,
+      "id": "maths-lesbre-1",
+      "app": "claude"
+    },
+    {
+      "n": 11,
+      "id": "physics-lesbre-1",
+      "app": "claude"
+    },
+    {
+      "n": 12,
+      "id": "physics-lesbre-2",
+      "app": "claude"
+    },
+    {
+      "n": 13,
+      "id": "maths-conduche-1",
+      "app": "chatgpt"
+    },
+    {
+      "n": 14,
+      "id": "paces-wisniewski-4",
+      "app": "syllo"
+    },
+    {
+      "n": 15,
+      "id": "paces-ruiz-4",
+      "app": "syllo"
+    },
+    {
+      "n": 16,
+      "id": "maths-lesbre-4",
+      "app": "chatgpt"
+    },
+    {
+      "n": 17,
+      "id": "physics-lesbre-5",
+      "app": "claude"
+    },
+    {
+      "n": 18,
+      "id": "paces-ruiz-1",
+      "app": "claude"
+    },
+    {
+      "n": 19,
+      "id": "maths-conduche-5",
+      "app": "syllo"
+    },
+    {
+      "n": 20,
+      "id": "maths-lesbre-5",
+      "app": "syllo"
+    },
+    {
+      "n": 21,
+      "id": "physics-lesbre-4",
+      "app": "claude"
+    },
+    {
+      "n": 22,
+      "id": "physics-thibierge-1",
+      "app": "syllo"
+    },
+    {
+      "n": 23,
+      "id": "physics-thibierge-5",
+      "app": "claude"
+    },
+    {
+      "n": 24,
+      "id": "paces-ruiz-5",
+      "app": "syllo"
+    },
+    {
+      "n": 25,
+      "id": "paces-wisniewski-5",
+      "app": "chatgpt"
+    },
+    {
+      "n": 26,
+      "id": "maths-conduche-3",
+      "app": "chatgpt"
+    },
+    {
+      "n": 27,
+      "id": "paces-wisniewski-3",
+      "app": "chatgpt"
+    },
+    {
+      "n": 28,
+      "id": "physics-thibierge-4",
+      "app": "chatgpt"
+    },
+    {
+      "n": 29,
+      "id": "physics-thibierge-3",
+      "app": "claude"
+    },
+    {
+      "n": 30,
+      "id": "maths-conduche-4",
+      "app": "syllo"
+    }
+  ]
+}

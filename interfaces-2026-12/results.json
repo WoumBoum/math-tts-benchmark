@@ -1,0 +1,128 @@
+{
+  "chatgpt": {
+    "strictCorrect": 1,
+    "strictWilson95": [
+      0.6,
+      16.7
+    ],
+    "n": 30,
+    "correct": 1,
+    "percent": 3.3,
+    "wilson95": [
+      0.6,
+      16.7
+    ],
+    "correctWithoutHesitation": 0,
+    "guessedCorrect": [
+      "version-2 #26 physics-thibierge-3"
+    ]
+  },
+  "claude": {
+    "strictCorrect": 2,
+    "strictWilson95": [
+      1.8,
+      21.3
+    ],
+    "n": 30,
+    "correct": 2,
+    "percent": 6.7,
+    "wilson95": [
+      1.8,
+      21.3
+    ],
+    "correctWithoutHesitation": 0,
+    "guessedCorrect": [
+      "version-1 #25 maths-lesbre-2",
+      "version-3 #6 physics-thibierge-2"
+    ]
+  },
+  "syllo": {
+    "strictCorrect": 27,
+    "strictWilson95": [
+      74.4,
+      96.5
+    ],
+    "n": 30,
+    "correct": 29,
+    "percent": 96.7,
+    "wilson95": [
+      83.3,
+      99.4
+    ],
+    "correctWithoutHesitation": 27,
+    "guessedCorrect": [
+      "version-1 #15 physics-thibierge-2",
+      "version-3 #3 physics-lesbre-3"
+    ]
+  },
+  "syllo-vs-chatgpt": {
+    "onlySyllo": 28,
+    "onlyOther": 0
+  },
+  "syllo-vs-claude": {
+    "onlySyllo": 27,
+    "onlyOther": 0
+  },
+  "sensitivity": {
+    "chatgpt-listeners": {
+      "correct": 1,
+      "wilson95": [
+        0.6,
+        16.7
+      ],
+      "onlySylloStrict": 26,
+      "onlyOther": 0,
+      "mcnemarP": 2.9802322387695312e-8
+    },
+    "chatgpt-clear": {
+      "correct": 1,
+      "wilson95": [
+        0.6,
+        16.7
+      ],
+      "onlySylloStrict": 26,
+      "onlyOther": 0,
+      "mcnemarP": 2.9802322387695312e-8
+    },
+    "chatgpt-borderline": {
+      "correct": 2,
+      "wilson95": [
+        1.8,
+        21.3
+      ],
+      "onlySylloStrict": 25,
+      "onlyOther": 0,
+      "mcnemarP": 5.960464477539063e-8
+    },
+    "claude-listeners": {
+      "correct": 2,
+      "wilson95": [
+        1.8,
+        21.3
+      ],
+      "onlySylloStrict": 25,
+      "onlyOther": 0,
+      "mcnemarP": 5.960464477539063e-8
+    },
+    "claude-clear": {
+      "correct": 7,
+      "wilson95": [
+        11.8,
+        40.9
+      ],
+      "onlySylloStrict": 20,
+      "onlyOther": 0,
+      "mcnemarP": 0.0000019073486328125
+    },
+    "claude-borderline": {
+      "correct": 12,
+      "wilson95": [
+        24.6,
+        57.7
+      ],
+      "onlySylloStrict": 16,
+      "onlyOther": 1,
+      "mcnemarP": 0.000274658203125
+    }
+  }
+}
